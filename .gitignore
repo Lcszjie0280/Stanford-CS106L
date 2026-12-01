@@ -1,0 +1,54 @@
+# Visual Studio / MSVC build & user artifacts
+.vs/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+*.ilk
+*.ipdb
+*.iobj
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+
+# C/C++ compiled objects & binaries
+*.d
+*.o
+*.obj
+*.lo
+*.slo
+*.pch
+*.gch
+*.a
+*.la
+*.lai
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
+*.app
+main
+
+# Python & Autograder virtual environments
+__pycache__/
+*.py[cod]
+*.whl
+.venv/
+venv/
+pyvenv.cfg
+pip-selfcheck.json
+
+# Obsidian / IDE / OS files
+.obsidian/
+.idea/
+.DS_Store
+Thumbs.db
