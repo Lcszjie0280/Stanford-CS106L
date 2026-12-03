@@ -21,6 +21,10 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Lecture09_FunctionTemplates
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Lecture10_LambdaFunctors", "Lecture10_LambdaFunctors\Lecture10_LambdaFunctors.vcxproj", "{D510276F-8C85-4816-B6B1-CB3BFE9B1A1F}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "iSpell", "iSpell\iSpell.vcxproj", "{7A00418F-2694-4BCE-9101-0CBF7A4F4016}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Lecture11_Overloading", "Lecture11_Overloading\Lecture11_Overloading.vcxproj", "{F11F4126-462D-481B-95B1-56D6F01249FC}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -101,6 +105,22 @@ Global
 		{D510276F-8C85-4816-B6B1-CB3BFE9B1A1F}.Release|x64.Build.0 = Release|x64
 		{D510276F-8C85-4816-B6B1-CB3BFE9B1A1F}.Release|x86.ActiveCfg = Release|Win32
 		{D510276F-8C85-4816-B6B1-CB3BFE9B1A1F}.Release|x86.Build.0 = Release|Win32
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Debug|x64.ActiveCfg = Debug|x64
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Debug|x64.Build.0 = Debug|x64
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Debug|x86.ActiveCfg = Debug|Win32
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Debug|x86.Build.0 = Debug|Win32
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Release|x64.ActiveCfg = Release|x64
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Release|x64.Build.0 = Release|x64
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Release|x86.ActiveCfg = Release|Win32
+		{7A00418F-2694-4BCE-9101-0CBF7A4F4016}.Release|x86.Build.0 = Release|Win32
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Debug|x64.ActiveCfg = Debug|x64
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Debug|x64.Build.0 = Debug|x64
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Debug|x86.ActiveCfg = Debug|Win32
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Debug|x86.Build.0 = Debug|Win32
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Release|x64.ActiveCfg = Release|x64
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Release|x64.Build.0 = Release|x64
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Release|x86.ActiveCfg = Release|Win32
+		{F11F4126-462D-481B-95B1-56D6F01249FC}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
