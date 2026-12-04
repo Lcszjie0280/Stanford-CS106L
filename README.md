@@ -25,6 +25,7 @@ CS106L/
 - `CS106L_Lecture_09_Function_Templates.md`
 - `CS106L_Lecture_10_Lambdas_and_Functors.md`
 - `CS106L_Lecture_11_Operator_Overloading_and_Static.md`
+- `CS106L_Lecture_12_Special_Member_Functions.md`
 - `CS106L_Project_01_Ispell_Obsidian_Review.md`
 - `Simple Coding/` — Lecture coding exercises
 
@@ -40,6 +41,7 @@ Open `lectures/CS106L.sln` in Visual Studio to build and run lecture exercises:
 - `Lecture09_FunctionTemplates`
 - `Lecture10_LambdaFunctors`
 - `Lecture11_Overloading`
+- `Lecture12_SpecialMemberFunctions`
 - `iSpell` (VS project wrapper for `projects/project1`)
 
 ### 3. Projects (`projects/`)
